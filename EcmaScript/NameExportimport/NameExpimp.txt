@@ -1,0 +1,6 @@
+
+1.In name export multiple or unlimited items are allowed.
+2.Export Synatx--> export let name ()=>{
+
+}
+3.Import Synatx-->import {name} form "/file.js"

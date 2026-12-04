@@ -1,0 +1,8 @@
+//EventLoop-->Enabels async nature in js
+
+1.Callstack(I/O);
+2.MicroTask Queue(Promise)
+3.MacroTask(setInterval,setTimeout)
+
+
+

@@ -1,0 +1,3 @@
+
+
+localStorage.setItem("name","Soumodeep");

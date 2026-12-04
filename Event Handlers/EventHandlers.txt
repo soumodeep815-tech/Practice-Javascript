@@ -1,0 +1,15 @@
+
+Event -->Event is a function that occurs in browser.
+Example of Event-->1.Click 2.scrolling 3.change 4.focus 6.Resize
+
+a. Mouse Events-->Click,Double Click ,Mouse Over,Mouse Out
+b.Keyboard Events-->Keypress,KeyUp,KeyDown.
+c.Form Events-->Submit,focus,blur,change
+d.Others-->Resize,scrolling etc
+
+
+Handlers--Handlers is a function or logic that executed when a specfic event occures.
+
+EventHandlers-->EventHandlers are a function that run when a event occurs.
+
+EventListner-->Its a built in js method to attach event to html element.

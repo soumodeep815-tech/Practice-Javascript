@@ -1,0 +1,20 @@
+
+
+BOM=Browser Object Model;
+DOM=Document Object Model;
+
+Document = refers to the html and document loded in Browser.
+Object= the javascript Object representation of the document.
+Model= Connection between js and html.
+
+Features:
+1.dom refers to the entire html not just view port
+
+
+Element Referencing=>
+1.ById(getElementById);
+2.ByClass(getElementByClass);
+3.ByTag(getElementbyTag);
+4.QuerrySElector(querrySelector and  querrySelectorAll())
+
+

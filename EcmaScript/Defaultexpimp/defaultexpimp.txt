@@ -1,0 +1,6 @@
+
+1.In case of default export import only 1 item is allowed.
+2.Export Syntax---- let name=()=>{
+
+} export default name;
+3.Import Syntax--> import name from ".file.js"
